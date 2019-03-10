@@ -4,47 +4,80 @@ Some of the Necessary functions (methods to be exact) are available for your use
 ```php
 Shongjukti::getAttachmentTypesByScopeKey($scopeKey)
 ```
-> **Attributes:**<br>
-> `$scopeKey:` The registered Scope key
+> **Parameters:**<br>
+> `$scopeKey:` _(string)_ The registered Scope key
 
-_return_ `object` Attachment Types Object.
+Return _`(object)`_ Attachment Types Object.
 
 ## Store Attachments
 ```php
 Shongjukti::storeAttachments($inputs, $scopeKey = null, $scopeId = null)
 ```
-> **Attributes:**<br>
-> `$inputs:` All the items of the form: `$request->all()`<br>
-> `$scopeKey:` The registered Scope key. Default: `null`<br>
-> `$scopeId:` The id of the Scope. Default: `null`
+> **Parameters:**<br>
+> `$inputs:` _(array)_ All the items of the form: `$request->all()`<br>
+> `$scopeKey:` _(string)_ The registered Scope key. Default: `null`<br>
+> `$scopeId:` _(integer)_ The id of the Scope. Default: `null`
 
-_return_ `array|boolean` If uploads succeed, returns true, else array of errors.
+Return _`(array|boolean)`_ If uploads succeed, returns true, else array of errors.
 
 ## Get Attachments
 ```php
 Shongjukti::getAttachments($scopeKey, $scopeId)
 ```
-> **Attributes:**<br>
-> `$scopeKey:` The registered Scope key<br>
-> `$scopeId:` The id of the Scope
+> **Parameters:**<br>
+> `$scopeKey:` _(string)_ The registered Scope key<br>
+> `$scopeId:` _(integer)_ The id of the Scope
 
-_return_ `object` Database result object.
+Return _`(object)`_ Database result object.
 
 ## Get Attachments for Edit
 ```php
 Shongjukti::getAttachmentsForEdit($scopeKey, $scopeId)
 ```
-> **Attributes:**<br>
-> `$scopeKey:` The registered Scope key<br>
-> `$scopeId:` The id of the Scope
+> **Parameters:**<br>
+> `$scopeKey:` _(string)_ The registered Scope key<br>
+> `$scopeId:` _(integer)_ The id of the Scope
 
-_return_ `array` Array of attachments for iteration.
+Return _`(array)`_ Array of attachments for iteration.
 
-## Attachment Type (Index) Page URL
+## Attachment Type Index Page URL
 ```php
 Shongjukti::attachmentTypeIndexLink($scopeKey = null)
 ```
-> **Attributes:**<br>
-> `$scopeKey:` The registered Scope key. Default: `null`
+> **Parameters:**<br>
+> `$scopeKey:` _(string)_ The registered Scope key. Default: `null`
 
-_return_ `string` URL of Attachment Type index page.
+Return _`(string)`_ URL of Attachment Type index page.
+
+## Attachment Type Create Page URL
+```php
+Shongjukti::attachmentTypeCreateLink()
+```
+Return _`(string)`_ URL of Attachment Type create page.
+
+## Attachment Type Edit Page URL
+```php
+Shongjukti::attachmentTypeEditLink($id)
+```
+> **Parameters:**<br>
+> `$id:` _(integer)_ The ID of the item to be edited
+
+Return _`(string)`_ URL of Attachment Type edit page.
+
+## Bytes to Megabytes
+```php
+Shongjukti::bytesToMb($bytes)
+```
+> **Parameters:**<br>
+> `$bytes:` _(integer)_ Bytes
+
+Return _`(integer)`_ Megabytes.
+
+## MIME Type for Extension
+```php
+Shongjukti::mimeTypesFromExtensions($fileExtensions)
+```
+> **Parameters:**<br>
+> `$fileExtensions:` _(string)_ Comma-separated, [with/without] dot-annotated File extensions
+
+Return _`(array)`_ Array of MIME types.
