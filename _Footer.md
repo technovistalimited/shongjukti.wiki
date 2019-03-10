@@ -1,2 +1,2 @@
 ----
-<sub>[TechnoVista Limited](https://technovista.com.bd/)</sub>
+<sup>[TechnoVista Limited](https://technovista.com.bd/)</sup>
