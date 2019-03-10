@@ -1,6 +1,6 @@
 ## Overriding Routes
 If you want to override the routes defined by the package, you will need to make sure that, the order of the Providers are accordingly<sup>1</sup>:
-```
+```php
 App\Providers\RouteServiceProvider::class, // Route before the package service provider
 Technovistalimited\Shongjukti\ShongjuktiServiceProvider::class, // Package service provider
 ```
@@ -15,7 +15,7 @@ All the blades defined by the package are automatically published to your app's 
 
 ### Modifying Attachment Types Blades
 If you want to load the Attachment Types pages in different template, simply change:
-```
+```php
 @extends('shongjukti::layouts.layout')
 ```
 to your layout blade.
