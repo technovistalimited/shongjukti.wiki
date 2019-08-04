@@ -40,6 +40,26 @@ Shongjukti::getAttachmentsForEdit($scopeKey, $scopeId)
 
 Return _`(array)`_ Array of attachments for iteration.
 
+## Remove Attachment
+```php
+Shongjukti::removeAttachment($existingPath)
+```
+> **Parameters:**<br>
+> `$existingPath:` _(string)_ The path to the existing attachment
+
+Remove the attachment from the directory path only (to delete attachment from database, use `Shongjukti::deleteAttachment()`)
+
+## Delete Attachment
+```php
+Shongjukti::deleteAttachment($scopeKey, $scopeId, $existingPath)
+```
+> **Parameters:**<br>
+> `$scopeKey:` _(string)_ The registered Scope key<br>
+> `$scopeId:` _(integer)_ The id of the Scope<br>
+> `$existingPath:` _(string)_ The path to the existing attachment
+
+Deletes the attachment from database and remove it from the directory path
+
 ## Attachment Type Index Page URL
 ```php
 Shongjukti::attachmentTypeIndexLink($scopeKey = null)
