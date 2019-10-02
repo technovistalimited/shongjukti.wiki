@@ -1,6 +1,6 @@
 ## Step 1: Download and Setup
 ```
-composer require technovistalimited/shongjukti:dev-master
+composer require technovistalimited/shongjukti
 ```
 
 ### Providers array
