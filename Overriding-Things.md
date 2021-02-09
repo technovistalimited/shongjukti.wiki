@@ -12,7 +12,7 @@ Then, in your app `routes/web.php` define the route you want. You can copy-paste
  *
  * @package technovistalimited/shongjukti
  */
-Route::group(['namespace' => '\Technovistalimited\Shongjukti\App\Controllers'], function () {
+Route::group(['namespace' => '\Technovistalimited\Shongjukti\Controllers'], function () {
     Route::group(['middleware' => ['auth']], function () {
         // Note the plural 'attachment-types' with 's'.
         Route::get('attachment-types/{scope_key?}', 'AttachmentTypeController@index')->name('attachment_type.index')->middleware('auth', 'permissions:view_attachment_type');
